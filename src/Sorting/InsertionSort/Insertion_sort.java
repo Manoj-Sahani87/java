@@ -1,4 +1,4 @@
-package Sorting;
+package Soring.InsertionSort;
 
 public class Insertion_sort {
     public static void printArray(int arr[]){

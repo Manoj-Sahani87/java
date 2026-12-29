@@ -1,4 +1,4 @@
-package BinarySearch;
+package Searching.BinarySearch;
 
 // https://leetcode.com/problems/search-in-rotated-sorted-array/
 public class RotatedSortedArray {
